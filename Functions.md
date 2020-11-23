@@ -1,10 +1,10 @@
-##Summary 
+## Summary 
 You can use the following function:
 * installDevonIde
 * installCobiGen
 
-###InstallDevonIde
+### InstallDevonIde
 
-###installCobiGen
+### installCobiGen
 
 
