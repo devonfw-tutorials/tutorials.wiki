@@ -35,5 +35,5 @@ Additional text
 ```
 If you want to show additional text at the end of the step, pay attention to the syntax. You need to embed the step in '====' characters.
 
-To generate the tutorial you have to use the tutorial-compiler (https://github.com/devonfw-forge/tutorial-compiler). You can find a description how to set up the compiler in the tutorial-compiler repository.
+To generate the tutorial you have to use the tutorial-compiler (https://github.com/devonfw-forge/tutorial-compiler). You can find a description how to set up the compiler in the tutorial-compiler repository.<br>
 https://github.com/devonfw-forge/tutorial-compiler/wiki/Setup
