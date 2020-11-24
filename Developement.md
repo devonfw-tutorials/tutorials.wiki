@@ -3,7 +3,7 @@
 In this section we will describe how you can implement your own tutorials.
 
 ### How to create a playbook
-To create a tutorial you have to use the following asciidoc syntax in playbooks/*/index.asciidoc:
+To create a tutorial you have to use the following asciidoc syntax in */index.asciidoc (where * is the name of the playbook) :
 
 
 ```
