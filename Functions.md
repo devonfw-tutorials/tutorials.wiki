@@ -35,7 +35,7 @@ cobiGenJava("path/to/java/file/MyEntity.java",[1,3,5,6,8])
 
 ### createProject
 #### parameter 
-1. the programming language you will use for this project
+1. the programming language that you will use for this project
 2. project name
 
 #### example 
