@@ -33,12 +33,12 @@ cobiGenJava("path/to/java/file/MyEntity.java",[1,3,5,6,8])
 
 ***
 
-### createProject
+### createDevon4jProject
 #### parameter 
-1. the programming language that you will use for this project
-2. the project name
+1. the project name
+2. the absolute path to the parent folder
 
 #### example 
-createProject("java","cobigenexample")
+createDevon4jProject("cobigenexample", "/root/devonfw/workspace/main")
 
 ***
