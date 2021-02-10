@@ -8,9 +8,13 @@ The following functions are already implemented:
 * buildJava
 * createFile
 * changeFile
+* createFolder
 * cloneRepository
 * runServerJava
+* buildNg
 * npmInstall
+* downloadFile
+* nextKatacodaStep
 
 ***
 
@@ -110,6 +114,13 @@ A placeholder is optional. If you do not define a placeholder, the content in th
 
 Please try not to use custom placeholders. Keep in mind that you might want to build the project before changing them. Custom placeholders with a comment-syntax (e.g. "//PLACEHOLDER") will be removed by the console-environment and others might cause errors.
 
+***
+
+### createFolder
+#### parameter 
+1. Path of the folder to be created, relative to the workspace directory. Subdirectories are also created.
+#### example 
+createFolder("directoryPath/subDirectory")
 
 ***
 
@@ -125,6 +136,7 @@ cloneRepository("devonfw-forge", "https://github.com/devonfw-forge/tutorial-comp
 Repository will be cloned into a newly created subdirectory devonfw-forge.
 
 ***
+
 
 ### runServerJava
 #### parameter 
@@ -148,6 +160,29 @@ npmInstall("my-thai-star/angular")
 
 ***
 
+### downloadFile
+#### parameter 
+1. URL of the file to be downloaded.
+2. Name of file.
+3. (Optional) Downloads file to a given directory relative to workspace. Directory is created, if its not existing.
+#### example 
+downloadFile("https://bit.ly/2BCkFa9", "file", "downloads")
+
+***
+
+### buildNg
+#### parameter 
+1. Path to the angular project relative to workspace
+2. (Optional) Custom output directory.
+#### example 
+buildNg("exampleAngularProject")
+Will build the angular project to default output directory defined in angular.json outputPath key, normally set to dist/.
+
+buildNg("exampleAngularProject", "testOutput")
+Will build the angular project to output directory testOutput.
+
+***
+
 ### runClientNg
 #### parameter 
 1. Path to the angular project from which the frontend server is to be started.
@@ -159,5 +194,21 @@ runClientNg("jump-the-queue/angular", { "startupTime": 200, "port": 4200, "path"
 startupTime = Time in seconds to wait before checking if the server is running
 port: Port on which the server is running
 path: The URL path on which is checked if the server is running
+
+***
+
+### nextKatacodaStep
+#### parameter
+1. The title of the step.
+2. An array of json objects with files, content, or images to be rendered within the katacoda step.
+#### example 
+nextKatacodaStep("Step title", [{ "file": "files/description.md" }, { "content": "This is just plain content." }, { "image": "files/image.png" }])
+
+#### Details
+Available attributes in the json objects:
+
+file: Path to a file whose content is to be displayed in the katacoda step (e.g. .md or .txt file).
+content: Plain text to be displayed in the katacoda step.
+image: Path to an image to be displayed in the katacoda step.
 
 ***
