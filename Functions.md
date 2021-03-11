@@ -13,8 +13,10 @@ The following functions are already implemented:
 * runServerJava
 * buildNg
 * npmInstall
+* dockerCompose
 * downloadFile
 * nextKatacodaStep
+* adaptTemplatesCobiGen
 
 ***
 
@@ -92,7 +94,7 @@ createFile("cobigenexample/core/src/main/java/com/example/application/cobigenexa
 #### parameter 
 1. Path of the file to be changed (relative path to the workspace directory)
 2. 
- *  path of the file to get the content from or a string, that should be inserted.
+ *  Path of the file to get the content from or a string, that should be inserted.
  * (Optional) Name of a placeholder 
 #### example 
 changeFile("cobigenexample/core/src/main/java/com/example/application/cobigenexample/customermanagement/dataaccess/api/CustomerEntity.java", { "file": "files/Placeholder.java", "placeholder": "private static final long serialVersionUID = 1L;" })
@@ -102,6 +104,8 @@ If you want to add content from a file:
 {"file": "[path]"}
 If you want to add a string to a file: 
 {"content": "[string]"}
+If you want to add different contents for the katacoda and console runner, then use the properties "fileConsole" and "fileKatacoda" or "contentConsole" and "contentKatacoda":
+{"fileConsole": "[pathToConsoleFile]", "fileKatacoda": "[pathToKatacodaFile]"}
 ##### Name of the placeholder
 If you want to insert content into your code between two existing lines, take the previous line as your placeholder. Add your placeholder into the new file or string, otherwise it will be replaced entirely.
 
@@ -155,8 +159,30 @@ path: The URL path on which is checked if the server is running
 ### npmInstall
 #### parameter 
 1. Path to the project where the dependencies from the package.json file are to be installed.
-#### example 
+2. Json-object: Name of a package, global or local installation, or array of npm arguments
+* (Optional) name of a package {"name": string }
+* (Optional) global or local installation. Default is local, therefore false {"global" : boolean }
+* (Optional) array of npm arguments as json-object {"args": string[]}
+#### example
+npmInstall("jump-the-queue/angular", {"name": "@angular/cli", "global": true, "args": ["--save-dev"]})
+will run 'npm install -g --save-dev @angular/cli' in the directory 'jump-the-queue/angular'.
+
 npmInstall("my-thai-star/angular")
+will run 'npm install' in the directory 'my-thai-star/angular'
+
+***
+
+### dockerCompose
+#### parameter 
+1. Path to the directory where the docker-compose.yml file is located, relative to workspace.
+2. Assertion information. Only needed for the console runner to check if the server was started properly.
+#### example 
+dockerCompose("my-thai-star", { "startupTime": 600, "port": 8081, "path": "" })
+
+##### Assertion information
+startupTime = Time in seconds to wait before checking if the server is running
+port: Port on which the server is running
+path: The URL path on which is checked if the server is running
 
 ***
 
@@ -201,6 +227,7 @@ path: The URL path on which is checked if the server is running
 #### parameter
 1. The title of the step.
 2. An array of json objects with files, content, or images to be rendered within the katacoda step.
+3. (Optional) Path to the current directory where the user is located (relative to the workspace directory). Only needed if the directory is changed within this step.
 #### example 
 nextKatacodaStep("Step title", [{ "file": "files/description.md" }, { "content": "This is just plain content." }, { "image": "files/image.png" }])
 
@@ -210,5 +237,14 @@ Available attributes in the json objects:
 file: Path to a file whose content is to be displayed in the katacoda step (e.g. .md or .txt file).
 content: Plain text to be displayed in the katacoda step.
 image: Path to an image to be displayed in the katacoda step.
+
+***
+
+
+### adaptTemplatesCobiGen
+#### parameter
+* No parameters
+#### example
+adaptTemplatesCobiGen()
 
 ***
