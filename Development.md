@@ -20,8 +20,19 @@ In the next lines, you have to provide the description of the tutorial surrounde
 ```
 ====
 Description of the tutorial
+
+== Prerequisites
+* First prerequisite
+* Second prerequisite 
+
+== Learning goals
+Describe in few words what the user is going to learn in this tutorial.
+
+Some additional text...
 ====
 ```
+The description must contain a '== Prerequisites' and a '== Learning goals' part. Otherwise pull requests will be automatically rejected by the GitHub action.
+
 
 The description is followed by the steps. Every step has
 * an explanation
