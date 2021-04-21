@@ -8,6 +8,7 @@ Every tutorial has three main parts
 * a description of the tutorial. Here you should tell the user what he is going to learn in this tutorial.
 * at least one step
 Additionally, there are optional parts
+* a subtitle
 * a conclusion of the tutorial. This will be shown at the last page and can be used to summarize the learned, to foreshadow the next steps on the learning path or to mention useful sources.
 
 The tutorials are written in asciidoc files. 
@@ -17,6 +18,13 @@ The three main parts and the optional parts of the tutorial will be written in t
 ```
 = Title
 ```
+
+Optionally, you can add a subtitle for the tutorial in the second line:
+```
+== Subtitle
+```
+This should be a short description of the tutorial, which is shown together with the title on the overview page.
+
 In the next lines, you have to provide the description of the tutorial surrounded by ```====```.
 
 ```
