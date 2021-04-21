@@ -3,15 +3,17 @@
 In this section we will describe how you can implement your own tutorials.
 
 ### How to create a playbook
-Every tutorial has three parts
+Every tutorial has three main parts
 * title
 * a description of the tutorial. Here you should tell the user what he is going to learn in this tutorial.
 * at least one step
+Additionally, there are optional parts
+* a conclusion of the tutorial. This will be shown at the last page and can be used to summarize the learned, to foreshadow the next steps on the learning path or to mention useful sources.
 
 The tutorials are written in asciidoc files. 
 To create a tutorial you have to create a new folder for your tutorial. In this new folder you have to create a file called index.asciidoc
 
-The three parts of the tutorial will be written in this file. Put the title of the tutorial in the first line:
+The three main parts and the optional parts of the tutorial will be written in this file. Put the title of the tutorial in the first line:
 ```
 = Title
 ```
@@ -98,6 +100,14 @@ functionName4(parameters)
 --
 ```
 
+You can also add an optional conclusion text, which is shown on completion of the tutorial. Use this to summarize the important content of the tutorial, to point out what to learn next or to mention other useful informations.
+To do that, you have to provide the conclusion of the tutorial surrounded by ```====```.
+
+```
+====
+Conclusion of the tutorial
+====
+```
 
 ### Generate the tutorial
 The easiest way to generate the tutorial is to create a pull request with your playbook in the tutorials repository. To do this, you need to fork this repository. The playbook in your pull request will be build automatically and published to https://katacoda.com/devonfw-dev.<br>
