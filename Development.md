@@ -76,6 +76,7 @@ These blocks are combined to a complete tutorial.
 
 ```
 = Title
+== Subtitle
 ====
 Description of the tutorial
 ====
