@@ -72,6 +72,17 @@ The explanation of the results
 ====
 ```
 
+You can also add an optional conclusion text, which is shown on completion of the tutorial. Use this to summarize the important content of the tutorial, to point out what to learn next or to mention other useful informations.
+
+To do that, you have to provide the conclusion at the end of the tutorial (after the last step) surrounded by ```====```.
+
+```
+====
+Conclusion of the tutorial
+====
+```
+
+
 These blocks are combined to a complete tutorial.
 
 ```
@@ -107,13 +118,7 @@ The explanation for the step 4
 --
 functionName4(parameters)
 --
-```
 
-You can also add an optional conclusion text, which is shown on completion of the tutorial. Use this to summarize the important content of the tutorial, to point out what to learn next or to mention other useful informations.
-
-To do that, you have to provide the conclusion at the end of the tutorial (after the last step) surrounded by ```====```.
-
-```
 ====
 Conclusion of the tutorial
 ====
