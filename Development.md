@@ -72,6 +72,28 @@ The explanation of the results
 ====
 ```
 
+You can also use mutliple functions in one step, so that they are show on one katacoda tutorial page.
+
+```
+The explanation for the step
+[step]
+--
+functionName1(parameters)
+functionName2(parameters)
+--
+```
+For this it's helpful to set a custom title for the page, to sum up all included functions in the step. Otherwise the headline  of the first function is used. But this also works with only one function.
+
+```
+The explanation for the step
+[step]
+== Custom Title for the step
+--
+functionName1(parameters)
+functionName2(parameters)
+--
+```
+
 You can also add an optional conclusion text, which is shown on completion of the tutorial. Use this to summarize the important content of the tutorial, to point out what to learn next or to mention other useful informations.
 
 To do that, you have to provide the conclusion at the end of the tutorial (after the last step) surrounded by ```====```.
@@ -115,9 +137,21 @@ The explanation of the results
 
 The explanation for the step 4
 [step]
+== Custom Title for step 4
 --
-functionName4(parameters)
+functionName4a(parameters)
+functionName4b(parameters)
 --
+
+====
+The explanation for the step 5
+[step]
+== Custom Title for step 5
+--
+functionName5(parameters)
+--
+The explanation of the results
+====
 
 ====
 Conclusion of the tutorial
