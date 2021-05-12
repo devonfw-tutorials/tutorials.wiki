@@ -74,7 +74,7 @@ will run "git clone https://github.com/[GitHub-name]/[playbook-name]" and checko
 
 **local** 
     You can use a local repository as workspace in your tutorial.
-    Clone the forked repository next to the tutorial-compiler folder and set the "local"-parameter to true {"local": true}
+    Clone the forked repository next to the tutorials folder. The console runner will always search for local folder first, before cloning a repository. If it doesn’t find a folder named 'workspace-devon4ng' next to the folders 'tutorials' and 'tutorial-compiler', it will clone depending on the given arguments the original or the forked repository instead.
     
     |--tutorial-compiler
     |--tutorials 
