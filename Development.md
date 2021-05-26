@@ -165,3 +165,27 @@ A tutorial which explains this process is available on the devonfw katacoda acco
 In advanced cases and for troubleshooting you can run the build on your local maschine. The generation of the tutorial is done by the tutorial-compiler (https://github.com/devonfw-tutorials/tutorial-compiler). You can find a description how to set up the compiler on your local machine in the tutorial-compiler repository.<br>
 https://github.com/devonfw-tutorials/tutorial-compiler/wiki/Setup<br>
 
+### How to create a course 
+A course is created by a [course-folder]-pathway.json file. 
+
+`
+{
+    "title": "[Course-Name]",
+    "description": "[Course-Description]",
+    "icon": "fa-katacoda",
+    "courses": 
+    [
+      {
+        "course_id": "[playbook-folder-name-1]",
+        "title": "[playbook title]",
+        "description": "[playbook description]"
+      },
+      {
+        "course_id": "[playbook-folder-name-2]",
+        "title": "[playbook title 2]"
+      }
+    ]
+  }
+
+` 
+
