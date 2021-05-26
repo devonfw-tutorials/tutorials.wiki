@@ -168,7 +168,7 @@ https://github.com/devonfw-tutorials/tutorial-compiler/wiki/Setup<br>
 ### How to create a course 
 A course is created by a [course-folder]-pathway.json file. 
 
-`
+```
 {
     "title": "[Course-Name]",
     "description": "[Course-Description]",
@@ -187,5 +187,5 @@ A course is created by a [course-folder]-pathway.json file.
     ]
   }
 
-` 
+``` 
 
