@@ -166,7 +166,7 @@ In advanced cases and for troubleshooting you can run the build on your local ma
 https://github.com/devonfw-tutorials/tutorial-compiler/wiki/Setup<br>
 
 ### How to create a course 
-A course is created by a ```[course-folder]-pathway.json``` file. 
+A course is created by a ```[course-folder-name]-pathway.json``` file. 
 
 ```
 {
@@ -189,3 +189,4 @@ A course is created by a ```[course-folder]-pathway.json``` file.
 
 ``` 
 
+The course will be generated automatically in the katacoda-scenario repository.
