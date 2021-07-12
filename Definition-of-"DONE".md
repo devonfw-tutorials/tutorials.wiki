@@ -6,7 +6,7 @@
 * I provided links for further related topics.
 * I did not just copy and paste the documentation into a tutorial. I broke down the information into smaller and more simple packages.
 * I want to teach something. Therefore, I did not just write down the steps and results but explained why this step was necessary.
-* I have many small steps than a few big steps.
+* I rather made many small steps than a few big steps.
 * I used images and code examples in my tutorial which were provided in the devonfw documentation. Plain text gets boring after time.
 * I used an organized structure in my tutorial.
 * I proofread my tutorial:
