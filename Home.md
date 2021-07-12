@@ -3,9 +3,6 @@
 To download and setup the tutorial-compiler use the description in the setup section.<br/>
 [Setup](https://github.com/devonfw-tutorials/tutorial-compiler/wiki/Setup)
 
-If you want to know if your tutorial complies with the general guidelines, read the definition of "DONE".<br/>
-[Definition of "DONE"](https://github.com/devonfw-tutorials/tutorials/wiki/Definition-of-%22DONE%22)
-
 The Development section may help you to contribute code to the tutorial-compiler.<br/>
 [Development](https://github.com/devonfw-tutorials/tutorial-compiler/wiki/Development)
 
@@ -20,5 +17,8 @@ Learn more about the project structure.<br/>
 
 You find a List of Assertions which are already implemented in the Assertions section.<br/>
 [Assertions](https://github.com/devonfw-tutorials/tutorial-compiler/wiki/Assertions)
+
+If you want to know if your tutorial complies with the general guidelines, read the definition of "DONE".<br/>
+[Definition of "DONE"](https://github.com/devonfw-tutorials/tutorials/wiki/Definition-of-%22DONE%22)
 
 
