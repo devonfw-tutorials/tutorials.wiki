@@ -1,19 +1,19 @@
 # **General**
-* I keep my tutorial name short. For a small explanation of my tutorial, I make use of sub-topics.
+* I kept the name of my tutorial short. For a small explanation of my tutorial, I made use of sub-topics.
 * I described what I wanted to train in a few words and clearly state the objective of my tutorial. This should give the reader an idea of what to expect from my tutorial and help them to determine if they really want to learn this topic.
-* I address the user directly.
-* I am clear and concise in my writing. 
-* I always provide links for further related topics.
-* I do not just copy and paste the documentation into a tutorial. I break down the information into smaller and more simple packages.
-* I want to teach something. Therefore, I do not just write down the steps and results but explain why this step is necessary.
-* I rather have many small steps than a few big steps.
-* I make use of images and code examples in my tutorial which are provided in the devonfw documentation. Plain text gets boring after time.
-* I use an organized structure in my tutorial.
+* I addressed the user directly.
+* I was clear and concise in my writing. 
+* I provided links for further related topics.
+* I did not just copy and paste the documentation into a tutorial. I broke down the information into smaller and more simple packages.
+* I want to teach something. Therefore, I did not just write down the steps and results but explained why this step was necessary.
+* I have many small steps than a few big steps.
+* I used images and code examples in my tutorial which were provided in the devonfw documentation. Plain text gets boring after time.
+* I used an organized structure in my tutorial.
 * I proofread my tutorial:
      1. Are the steps available and in the correct order? 
      1. Are there any spelling mistakes? 
      1. Does everything make sense?
-* I run through the latest update of my tutorial in Katacoda-Dev and check if everything is working as intended BEFORE requesting a review.
+* I ran through the latest update of my tutorial in Katacoda-Dev and checked if everything was working as intended BEFORE requesting a review.
 
 # **Technical**
 * The files that were used in `nextKatacodaStep `are available in `.asciidoc` files and do not contain Katacoda Syntax. `nextKatacodaStep` is almost never needed.
@@ -40,5 +40,5 @@
 
 ### Only for Try Out-tutorials:
 
-* I want to showcase a certain sample project/feature and its capabilities in a fast and straightforward way to the reader. Example: Tutorial for launching MyThaiStar, so the reader can click through it, and see what is possible.
-* I provide little explanation of the things done in the tutorial.
+* I wanted to showcase a certain sample project/feature and its capabilities in a fast and straightforward way to the reader. Example: Tutorial for launching MyThaiStar, so the reader can click through it, and see what is possible.
+* I provided little explanation of the things done in the tutorial.
