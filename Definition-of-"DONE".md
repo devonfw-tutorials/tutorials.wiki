@@ -17,7 +17,7 @@
 
 # **Technical**
 * The files that were used in `nextKatacodaStep `are available in `.asciidoc` files and do not contain Katacoda Syntax. `nextKatacodaStep` is almost never needed.
-* Commands like `--- cd devonfw {{execute T1}} ---` should not be used, as it could break certain functionalities 
+* Commands like `--- cd devonfw {{execute T1}} ---` should not be used, as it could break certain functions. 
 
 # Different types of tutorials
 * “Learning”: The user gets a detailed explanation of certain code/feature/functionality.
