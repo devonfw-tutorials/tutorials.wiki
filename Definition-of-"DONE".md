@@ -1,5 +1,5 @@
 # **General**
-* I kept the name of my tutorial short. For a small explanation of my tutorial, I made use of sub-topics.
+* I kept the name of my tutorial short. For a small explanation of my tutorial, I used sub-topics.
 * I described what I wanted to train in a few words and clearly state the objective of my tutorial. This should give the reader an idea of what to expect from my tutorial and help them to determine if they really want to learn this topic.
 * I addressed the user directly.
 * I was clear and concise in my writing. 
