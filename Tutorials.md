@@ -109,7 +109,7 @@ There is the option to add tags to your tutorials. To do that, you have to add t
 tagType=tag0;tag1
 tagType=tag0;tag1;tag2
 --
-````
+```
 
 You can also add an optional conclusion text, which is shown on completion of the tutorial. Use this to summarize the important content of the tutorial, to point out what to learn next or to mention other useful informations.
 
